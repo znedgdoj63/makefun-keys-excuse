@@ -6,7 +6,7 @@
 
 A tiny program that lets the keys explain themselves, in exactly one sentence:
 
-> Sorry, we panicked when the grocery bag tore Tuesday, clicked the latch, and hid in your coat pocket because the spare key gets the credit and we wanted you to finally notice us.
+> After years as your bottle opener, box cutter, lottery scratcher, and back-pocket butt-warmer, we locked ourselves inside and unionized.
 
 Running it writes that sentence to `/output/entry.txt`.
 
